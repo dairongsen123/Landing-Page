@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Haven</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fff6e9;
+        }
+
+        /* Header */
+        header {
+            background: #3b2515;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 60px;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        /* Hero */
+        .hero {
+            height: 60vh;
+            background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') 
+                no-repeat center/cover;
+            position: relative;
+            color: white;
+        }
+
+        .hero-content {
+            position: absolute;
+            top: 50%;
+            left: 10%;
+            transform: translateY(-50%);
+        }
+
+        .hero h1 {
+            font-size: 65px;
+            margin: 0;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        .hero button {
+            background: #ffdd99;
+            padding: 12px 25px;
+            border: none;
+            font-size: 18px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 80px;
+        }
+
+        /* About */
+        .about {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about img {
+            width: 45%;
+            border-radius: 10px;
+        }
+
+        /* Coffee Items */
+        .coffee-items {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+        }
+
+        .coffee-card {
+            width: 30%;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .coffee-card img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        /* Menu */
+        .menu-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        /* Gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        /* Contact */
+        .contact-info {
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        /* Footer */
+        footer {
+            background: #3b2515;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+        .coffee-card img {
+            width: 100%;
+            height: 250px;   
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h2>Coffee Haven</h2>
+        <nav>
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#coffee">Coffee</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1>Fresh Coffee, Cozy Vibes</h1>
+            <p>Your favorite place to relax and enjoy premium brews.</p>
+            <button>Order Now</button>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About Us</h2>
+        <div class="about">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085" alt="coffee shop">
+            <p style="font-size:18px;">
+                Welcome to <b>Coffee Haven</b>, your cozy neighborhood café.  
+                We serve freshly roasted coffee, handcrafted beverages, and pastries made with love.  
+                Whether you're here to work, study, or unwind, our warm atmosphere will make you feel at home.
+            </p>
+        </div>
+    </section>
+
+    <!-- COFFEE -->
+    <section id="coffee">
+        <h2>Our Best Coffee</h2>
+        <div class="coffee-items">
+            <div class="coffee-card">
+                <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348" alt="">
+                <h3>Caramel Latte</h3>
+                <p>Sweet and smooth, with creamy milk foam.</p>
+            </div>
+            <div class="coffee-card">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="">
+                <h3>Classic Americano</h3>
+                <p>Bold espresso flavor balancing richness and aroma.</p>
+            </div>
+            <div class="coffee-card">
+                <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187" alt="">
+                <h3>Mocha Bliss</h3>
+                <p>Perfect blend of chocolate, milk, and espresso.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu">
+        <h2>Menu</h2>
+        <div class="menu-list">
+            <p>Espresso .......... $3.00</p>
+            <p>Cappuccino .......... $4.00</p>
+            <p>Latte .............. $4.50</p>
+            <p>Caramel Macchiato ... $5.00</p>
+            <p>Mocha .............. $4.80</p>
+            <p>Matcha Latte ........ $5.20</p>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085">
+            <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df">
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-info">
+            <p>📍 Location: Dagupan City，Philippines</p>
+            <p>📞 Phone: +63 931 140 8658</p>
+            <p>📧 Email: dairongsen123@gmail.com</p>
+            <p>🕒 Opening Hours: 8:00 AM – 10:00 PM</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Coffee Haven. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
